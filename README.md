@@ -239,6 +239,7 @@ Leet Code Problem solutions
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rashid16072005-bit/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rashid16072005-bit/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0275-h-index-ii](https://github.com/rashid16072005-bit/LeetCode/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/rashid16072005-bit/LeetCode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/rashid16072005-bit/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/rashid16072005-bit/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rashid16072005-bit/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -549,4 +550,8 @@ Leet Code Problem solutions
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/rashid16072005-bit/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rashid16072005-bit/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
